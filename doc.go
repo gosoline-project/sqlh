@@ -8,9 +8,8 @@
 // configuration, compression, AWS SDK, and local integration-test tooling.
 // The dependency graph includes an unmaintained OpenPGP module advisory;
 // this is not a vulnerability-free dependency baseline.
-// The SQLR revision inherited from main supplies query-field metadata and generic
-// default joins; security reconciliation does not replace it with a sibling
-// security branch or change public filtering, ordering, or persisted-field rules.
+// The released SQLR dependency includes the query-field metadata and default
+// join behavior inherited from main, including precedence for explicit joins.
 //
 // # Operations and transactions
 //
